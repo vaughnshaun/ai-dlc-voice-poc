@@ -1,0 +1,1 @@
+Two people are talking about the New York Knicks vs the San Antonio Spurs. One likes New York and the other likes San Antonio

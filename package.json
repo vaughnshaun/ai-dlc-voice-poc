@@ -1,0 +1,16 @@
+{
+  "name": "voice-metrics",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces --if-present",
+    "dev:backend": "npm --workspace @voice-metrics/backend run dev",
+    "dev:frontend": "npm --workspace @voice-metrics/frontend run dev",
+    "test": "npm run test --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present"
+  }
+}

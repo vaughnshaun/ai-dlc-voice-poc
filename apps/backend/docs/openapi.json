@@ -1,0 +1,129 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "Voice Metrics API",
+    "version": "0.1.0"
+  },
+  "paths": {
+    "/api/generation/script-jobs": {
+      "post": {
+        "summary": "Create a generation preview job",
+        "responses": {
+          "200": {
+            "description": "Generation job created"
+          }
+        }
+      }
+    },
+    "/api/generation/script-jobs/{jobId}": {
+      "get": {
+        "summary": "Read generation preview status",
+        "responses": {
+          "200": {
+            "description": "Generation job status"
+          }
+        }
+      }
+    },
+    "/api/generation/audio-jobs": {
+      "post": {
+        "summary": "Create an audio generation job",
+        "responses": {
+          "200": {
+            "description": "Audio job created"
+          }
+        }
+      }
+    },
+    "/api/generation/audio-jobs/{jobId}": {
+      "get": {
+        "summary": "Read audio generation status",
+        "responses": {
+          "200": {
+            "description": "Audio job status"
+          }
+        }
+      }
+    },
+    "/api/generation/audio-jobs/{jobId}/retry": {
+      "post": {
+        "summary": "Retry an audio generation job",
+        "responses": {
+          "200": {
+            "description": "Audio retry job created"
+          }
+        }
+      }
+    },
+    "/api/analysis/upload-jobs": {
+      "post": {
+        "summary": "Create an analysis audio upload job",
+        "responses": {
+          "200": {
+            "description": "Upload job accepted"
+          }
+        }
+      }
+    },
+    "/api/analysis/upload-jobs/{jobId}": {
+      "get": {
+        "summary": "Read upload job status",
+        "responses": {
+          "200": {
+            "description": "Upload job status"
+          }
+        }
+      }
+    },
+    "/api/analysis/transcription-jobs": {
+      "post": {
+        "summary": "Create a transcription job",
+        "responses": {
+          "200": {
+            "description": "Transcription job accepted"
+          }
+        }
+      }
+    },
+    "/api/analysis/transcription-jobs/{jobId}": {
+      "get": {
+        "summary": "Read transcription job status",
+        "responses": {
+          "200": {
+            "description": "Transcription job status"
+          }
+        }
+      }
+    },
+    "/api/analysis/analysis-jobs": {
+      "post": {
+        "summary": "Create a transcript analysis job",
+        "responses": {
+          "200": {
+            "description": "Analysis job accepted"
+          }
+        }
+      }
+    },
+    "/api/analysis/analysis-jobs/{jobId}": {
+      "get": {
+        "summary": "Read analysis job status",
+        "responses": {
+          "200": {
+            "description": "Analysis job status"
+          }
+        }
+      }
+    },
+    "/api/analysis/analysis-jobs/{jobId}/export": {
+      "get": {
+        "summary": "Export analysis result as plain text",
+        "responses": {
+          "200": {
+            "description": "Plain-text export"
+          }
+        }
+      }
+    }
+  }
+}
